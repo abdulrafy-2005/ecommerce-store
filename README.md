@@ -57,51 +57,6 @@ ecommerce-store/
 └── .env.example
 ```
 
-## 🚀 Getting Started
-
-### Prerequisites
-- [Node.js](https://nodejs.org/) (v18 or higher recommended)
-- [MongoDB](https://www.mongodb.com/try/download/community) installed locally, or a free [MongoDB Atlas](https://www.mongodb.com/cloud/atlas) cluster
-
-### Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/<your-username>/simple-ecommerce-store.git
-   cd simple-ecommerce-store
-   ```
-
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
-
-3. **Set up environment variables**
-
-   Copy `.env.example` to `.env` and fill in your values:
-   ```bash
-   cp .env.example .env
-   ```
-   ```
-   MONGO_URI=mongodb://127.0.0.1:27017/ecommerce_store
-   JWT_SECRET=your_long_random_secret_key
-   PORT=5000
-   ```
-
-4. **Seed sample products** (optional but recommended)
-   ```bash
-   npm run seed
-   ```
-
-5. **Start the server**
-   ```bash
-   npm start
-   ```
-
-6. Open your browser and go to:
-   ```
-   http://localhost:5000
-   ```
 
 ## 🔑 API Endpoints
 
@@ -116,18 +71,5 @@ ecommerce-store/
 | GET    | `/api/orders/myorders`     | Get logged-in user's orders          | Yes            |
 | GET    | `/api/orders/:id`          | Get a single order by ID              | Yes            |
 
-## 📸 Pages
 
-- **Home (`index.html`)** — product grid with search and "Add to Cart"
-- **Product Details (`product.html`)** — full description, quantity selector, add to cart
-- **Cart (`cart.html`)** — cart items, quantity updates, shipping form, checkout
-- **Login / Register** — account creation and authentication
-- **My Orders (`myorders.html`)** — order history with status and totals
 
-## 🎓 About
-
-This project was built as part of the **CodeAlpha Full Stack Development Internship** (Task 1 of 3).
-
-## 📄 License
-
-This project is open source and available for educational purposes.
